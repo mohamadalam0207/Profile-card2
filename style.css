@@ -1,0 +1,186 @@
+/* ---------- Base ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f5fa;
+  color: #222;
+  min-height: 100vh;
+}
+
+.page {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* ---------- Design 2: Profile Card ---------- */
+.card-wrap {
+  background: #f4f4f4;
+  padding: 40px 55px;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 315px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  padding-bottom: 22px;
+}
+
+.card-top {
+  height: 130px;
+  background: #4070f4;
+  position: relative;
+}
+
+.avatar {
+  position: absolute;
+  left: 50%;
+  bottom: -62px;
+  transform: translateX(-50%);
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 4px solid #4070f4;
+  background: #ffffff;
+  padding: 3px;
+}
+
+.avatar svg,
+.avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding-top: 76px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.role {
+  font-size: 14px;
+  color: #333;
+  margin-top: 4px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px 0 18px;
+}
+
+.social {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.fb { background: #3b5998; }
+.tw { background: #1da1f2; }
+.ig { background: #e1306c; }
+.yt { background: #e60023; }
+
+/* small CSS-drawn icons */
+.ig-icon {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  position: relative;
+}
+
+.ig-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 4px;
+  border: 1.5px solid #ffffff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.yt-icon {
+  width: 0;
+  height: 0;
+  border-left: 8px solid #ffffff;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  margin-left: 2px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 16px;
+}
+
+.pill {
+  flex: 1;
+  background: #4070f4;
+  color: #ffffff;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 10px 0;
+  border-radius: 25px;
+}
+
+.pill:hover {
+  background: #2f5ad6;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.divider {
+  width: 1px;
+  height: 14px;
+  background: #cfcfcf;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 480px) {
+  .card-wrap {
+    padding: 28px 16px;
+  }
+}
